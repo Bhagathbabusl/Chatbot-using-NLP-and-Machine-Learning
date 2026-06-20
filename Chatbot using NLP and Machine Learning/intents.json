@@ -1,0 +1,209 @@
+{
+ "intents": [
+
+  {
+   "tag": "greeting",
+   "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+   "responses": ["Hello! How can I help you?", "Hi there!", "Greetings!"]
+  },
+
+  {
+   "tag": "goodbye",
+   "patterns": ["Bye", "Goodbye", "See you later"],
+   "responses": ["Goodbye!", "Take care!", "See you soon!"]
+  },
+
+  {
+   "tag": "fever",
+   "patterns": [
+    "I have fever", "High temperature", "Feeling feverish",
+    "How to treat fever", "Fever symptoms"
+   ],
+   "responses": [
+    "Please take rest, drink fluids, and consult a doctor if fever persists.",
+    "Monitor your temperature and seek medical help if needed."
+   ]
+  },
+
+  {
+   "tag": "doctor_appointment",
+   "patterns": [
+    "Book doctor appointment", "Schedule doctor visit",
+    "I need a doctor", "Hospital appointment"
+   ],
+   "responses": [
+    "Sure, please provide preferred date and time.",
+    "Doctor appointment can be scheduled easily."
+   ]
+  },
+
+  {
+   "tag": "medicine",
+   "patterns": [
+    "Medicine for headache", "What to take for cold",
+    "Best medicine for fever", "Tablet for pain"
+   ],
+   "responses": [
+    "Please consult a doctor before taking medication.",
+    "Paracetamol is commonly used, but check with doctor."
+   ]
+  },
+
+  {
+   "tag": "health_general",
+   "patterns": [
+    "How to stay healthy", "Best diet", "Improve immunity",
+    "Healthy lifestyle", "How to stay fit"
+   ],
+   "responses": [
+    "Maintain balanced diet, exercise regularly, and sleep well.",
+    "Healthy lifestyle includes diet, exercise, and stress management."
+   ]
+  },
+
+  {
+   "tag": "course_info",
+   "patterns": [
+    "What courses do you offer", "Available courses",
+    "Course details", "Programs available"
+   ],
+   "responses": [
+    "We offer courses in AI, Data Science, and Web Development.",
+    "You can explore multiple professional courses on our platform."
+   ]
+  },
+
+  {
+   "tag": "fees",
+   "patterns": [
+    "Course fees", "How much cost", "Fee structure",
+    "Course price"
+   ],
+   "responses": [
+    "Fees vary by course. Please check official website.",
+    "We offer flexible pricing and installment options."
+   ]
+  },
+
+  {
+   "tag": "exam",
+   "patterns": [
+    "Exam date", "When is exam", "Exam schedule",
+    "Test timing"
+   ],
+   "responses": [
+    "Exam schedule will be shared via student portal.",
+    "Please check your dashboard for exam dates."
+   ]
+  },
+
+  {
+   "tag": "admission",
+   "patterns": [
+    "How to apply", "Admission process",
+    "Enroll in course", "Join course"
+   ],
+   "responses": [
+    "You can apply online through our website.",
+    "Fill application form and upload required documents."
+   ]
+  },
+
+  {
+   "tag": "learning",
+   "patterns": [
+    "How to learn coding", "Best programming language",
+    "What is Python", "How to study"
+   ],
+   "responses": [
+    "Start with basics, practice regularly, and build projects.",
+    "Python is beginner-friendly and widely used."
+   ]
+  },
+
+  {
+   "tag": "product_search",
+   "patterns": [
+    "Show products", "Find laptops", "Search mobile",
+    "Available products"
+   ],
+   "responses": [
+    "Here are some products based on your search.",
+    "Please specify category for better results."
+   ]
+  },
+
+  {
+   "tag": "order_status",
+   "patterns": [
+    "Where is my order", "Track order",
+    "Order status", "Order tracking"
+   ],
+   "responses": [
+    "Please provide your order ID to track.",
+    "You can track order using tracking link."
+   ]
+  },
+
+  {
+   "tag": "payment",
+   "patterns": [
+    "Payment methods", "UPI payment", "Credit card",
+    "How to pay"
+   ],
+   "responses": [
+    "We accept UPI, debit card, and credit card.",
+    "Multiple secure payment options available."
+   ]
+  },
+
+  {
+   "tag": "delivery",
+   "patterns": [
+    "Delivery time", "Shipping duration",
+    "When will order arrive"
+   ],
+   "responses": [
+    "Delivery takes 3–5 business days.",
+    "Shipping depends on your location."
+   ]
+  },
+
+  {
+   "tag": "refund",
+   "patterns": [
+    "Refund process", "Return product",
+    "Get my money back"
+   ],
+   "responses": [
+    "Refunds are processed within 5–7 days.",
+    "Contact support for refund assistance."
+   ]
+  },
+
+  {
+   "tag": "cancel_order",
+   "patterns": [
+    "Cancel my order", "Stop order",
+    "Order cancellation"
+   ],
+   "responses": [
+    "Please provide order ID to cancel.",
+    "Order can be canceled before shipping."
+   ]
+  },
+
+  {
+   "tag": "contact",
+   "patterns": [
+    "Contact support", "Help number",
+    "Customer care"
+   ],
+   "responses": [
+    "You can contact support via email or phone.",
+    "Our support team is available 24/7."
+   ]
+  }
+
+ ]
+}
